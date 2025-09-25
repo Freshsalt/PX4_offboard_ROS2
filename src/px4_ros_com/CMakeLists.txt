@@ -66,6 +66,10 @@ add_executable(offboard_control_srv src/examples/offboard/offboard_control_srv.c
 ament_target_dependencies(offboard_control_srv rclcpp px4_msgs)
 install(TARGETS offboard_control_srv DESTINATION lib/${PROJECT_NAME})
 
+# examples/offboard/offboard_control_srv_lhx
+add_executable(offboard_control_srv_lhx src/examples/offboard/offboard_control_srv_lhx.cpp)
+ament_target_dependencies(offboard_control_srv_lhx rclcpp px4_msgs)
+install(TARGETS offboard_control_srv_lhx DESTINATION lib/${PROJECT_NAME})
 
 ############
 # Install ##

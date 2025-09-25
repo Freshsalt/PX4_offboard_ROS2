@@ -276,6 +276,19 @@ offboard_control_srv/fast:
 .PHONY : offboard_control_srv/fast
 
 #=============================================================================
+# Target rules for targets named offboard_control_srv_lhx
+
+# Build rule for target.
+offboard_control_srv_lhx: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 offboard_control_srv_lhx
+.PHONY : offboard_control_srv_lhx
+
+# fast build rule for target.
+offboard_control_srv_lhx/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_control_srv_lhx.dir/build.make CMakeFiles/offboard_control_srv_lhx.dir/build
+.PHONY : offboard_control_srv_lhx/fast
+
+#=============================================================================
 # Target rules for targets named ament_cmake_python_copy_px4_ros_com
 
 # Build rule for target.
@@ -421,6 +434,30 @@ src/examples/offboard/offboard_control_srv.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_control_srv.dir/build.make CMakeFiles/offboard_control_srv.dir/src/examples/offboard/offboard_control_srv.cpp.s
 .PHONY : src/examples/offboard/offboard_control_srv.cpp.s
 
+src/examples/offboard/offboard_control_srv_lhx.o: src/examples/offboard/offboard_control_srv_lhx.cpp.o
+.PHONY : src/examples/offboard/offboard_control_srv_lhx.o
+
+# target to build an object file
+src/examples/offboard/offboard_control_srv_lhx.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_control_srv_lhx.dir/build.make CMakeFiles/offboard_control_srv_lhx.dir/src/examples/offboard/offboard_control_srv_lhx.cpp.o
+.PHONY : src/examples/offboard/offboard_control_srv_lhx.cpp.o
+
+src/examples/offboard/offboard_control_srv_lhx.i: src/examples/offboard/offboard_control_srv_lhx.cpp.i
+.PHONY : src/examples/offboard/offboard_control_srv_lhx.i
+
+# target to preprocess a source file
+src/examples/offboard/offboard_control_srv_lhx.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_control_srv_lhx.dir/build.make CMakeFiles/offboard_control_srv_lhx.dir/src/examples/offboard/offboard_control_srv_lhx.cpp.i
+.PHONY : src/examples/offboard/offboard_control_srv_lhx.cpp.i
+
+src/examples/offboard/offboard_control_srv_lhx.s: src/examples/offboard/offboard_control_srv_lhx.cpp.s
+.PHONY : src/examples/offboard/offboard_control_srv_lhx.s
+
+# target to generate assembly for a file
+src/examples/offboard/offboard_control_srv_lhx.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_control_srv_lhx.dir/build.make CMakeFiles/offboard_control_srv_lhx.dir/src/examples/offboard/offboard_control_srv_lhx.cpp.s
+.PHONY : src/examples/offboard/offboard_control_srv_lhx.cpp.s
+
 src/lib/frame_transforms.o: src/lib/frame_transforms.cpp.o
 .PHONY : src/lib/frame_transforms.o
 
@@ -466,6 +503,7 @@ help:
 	@echo "... frame_transforms"
 	@echo "... offboard_control"
 	@echo "... offboard_control_srv"
+	@echo "... offboard_control_srv_lhx"
 	@echo "... sensor_combined_listener"
 	@echo "... vehicle_gps_position_listener"
 	@echo "... src/examples/advertisers/debug_vect_advertiser.o"
@@ -483,6 +521,9 @@ help:
 	@echo "... src/examples/offboard/offboard_control_srv.o"
 	@echo "... src/examples/offboard/offboard_control_srv.i"
 	@echo "... src/examples/offboard/offboard_control_srv.s"
+	@echo "... src/examples/offboard/offboard_control_srv_lhx.o"
+	@echo "... src/examples/offboard/offboard_control_srv_lhx.i"
+	@echo "... src/examples/offboard/offboard_control_srv_lhx.s"
 	@echo "... src/lib/frame_transforms.o"
 	@echo "... src/lib/frame_transforms.i"
 	@echo "... src/lib/frame_transforms.s"

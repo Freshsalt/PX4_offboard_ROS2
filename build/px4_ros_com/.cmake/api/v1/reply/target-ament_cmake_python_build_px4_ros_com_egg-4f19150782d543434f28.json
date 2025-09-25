@@ -21,7 +21,7 @@
 			{
 				"command" : 2,
 				"file" : 1,
-				"line" : 120,
+				"line" : 124,
 				"parent" : 0
 			},
 			{
@@ -33,13 +33,19 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 122,
+				"line" : 141,
 				"parent" : 2
 			}
 		]
 	},
-	"id" : "ament_cmake_python_copy_px4_ros_com::@6890427a1f51a3e7e1df",
-	"name" : "ament_cmake_python_copy_px4_ros_com",
+	"dependencies" : 
+	[
+		{
+			"id" : "ament_cmake_python_copy_px4_ros_com::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "ament_cmake_python_build_px4_ros_com_egg::@6890427a1f51a3e7e1df",
+	"name" : "ament_cmake_python_build_px4_ros_com_egg",
 	"paths" : 
 	{
 		"build" : ".",
@@ -67,13 +73,13 @@
 		{
 			"backtrace" : 3,
 			"isGenerated" : true,
-			"path" : "/home/asus/ws_offboard_control/build/px4_ros_com/CMakeFiles/ament_cmake_python_copy_px4_ros_com",
+			"path" : "/home/asus/ws_offboard_control/build/px4_ros_com/CMakeFiles/ament_cmake_python_build_px4_ros_com_egg",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "/home/asus/ws_offboard_control/build/px4_ros_com/CMakeFiles/ament_cmake_python_copy_px4_ros_com.rule",
+			"path" : "/home/asus/ws_offboard_control/build/px4_ros_com/CMakeFiles/ament_cmake_python_build_px4_ros_com_egg.rule",
 			"sourceGroupIndex" : 1
 		}
 	],
